@@ -68,3 +68,12 @@ Python 3.10+ — standard library only. No pip install needed.
 ---
 
 *Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/Manzi-ol) · Project #05*
+
+## Install
+
+```bash
+pip install manzi-todo-cli
+todo-cli --help
+```
+
+Prebuilt wheels and sdists are attached to every GitHub Release. `publish.yml` ships the package to PyPI via Trusted Publishing (no API token).
